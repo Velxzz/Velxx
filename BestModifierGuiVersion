@@ -1,4 +1,4 @@
--- Modifier Gui V4.2 PRO (Wide Horizontal Layout with Tab Sidebar & Fixed Cosmic Theme)
+-- Modifier Gui V4.2 PRO
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 local HttpService = game:GetService("HttpService")
